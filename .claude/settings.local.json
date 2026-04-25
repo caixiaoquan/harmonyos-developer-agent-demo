@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uvicorn app.main:app --reload --host 0.0.0.0 --port 8000)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(npm install:*)",
+      "Bash(ls -la /tmp/huawei*)",
+      "Read(//c/Users/caixiaoquan/Downloads/**)",
+      "Bash(python3 -c ':*)",
+      "Bash(python -c ':*)"
+    ]
+  },
+  "skipWebFetchPreflight": true
+}
